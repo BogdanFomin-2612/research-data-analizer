@@ -1,0 +1,11 @@
+# wirtualne srodowisko
+.venv/
+
+__pycache__
+# pliki tymczasowe
+.pytest
+# pliki narzedzi testujacych
+.pytest_cache/
+
+# pliki Claude'a
+.omc/
